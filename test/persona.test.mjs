@@ -193,3 +193,18 @@ test('overlapping leases wait for retirement and only failed cleanup steps run a
   gate.resolve();await assert.rejects(first,/held/);assert.equal(roots.get(root),entry);
   failing=false;await entry.retryRetirement();assert.deepEqual(actions,['stop','release','release']);assert.equal(roots.has(root),false);
 });
+
+test('two valid collections merge above 100 presets and survive reopening', t => {
+  const dir = temporary(t), store = new PersonaStore(dir);
+  const collection = (start, count) => Array.from({ length: count }, (_, index) => ({
+    id: 'user:12345678-1234-4123-8123-' + String(start + index).padStart(12, '0'),
+    name: 'Preset ' + (start + index), text: 'Test',
+  }));
+  const first = collection(1, 55), second = collection(56, 46);
+  store.update({ identitySavedPresets: first });
+  store.migrateLegacy({ identitySavedPresets: second }, join(dir, 'legacy'));
+  store.close();
+  const reopened = new PersonaStore(dir);
+  assert.deepEqual(reopened.config().identitySavedPresets, [...first, ...second]);
+  reopened.close();
+});
