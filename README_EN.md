@@ -2,16 +2,16 @@
 
 <h1 align="center">DSH Persona</h1>
 
-> **[DSH 0.3.0 RC1 · 0.2.8](https://github.com/gulagala001/dsh-persona-plugin/releases/latest)** · Use the RC1 .tgz asset. The installation links below are for DSH 0.2.2.
+> **[DSH 0.3.0 RC1 · 0.2.8](https://github.com/gulagala001/dsh-persona-plugin/releases/latest)** · For earlier DSH versions, use a [matching release](https://github.com/gulagala001/dsh-persona-plugin/releases).
 
 <p align="center"><strong>Give the assistant in DSH a personality of your choice: identity, tone, how it communicates and how it formats answers.</strong><br>A DeepSeek Harness plugin</p>
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
 <p align="center">
-  <a href="https://github.com/gulagala001/dsh-persona-plugin/releases/tag/v0.2.7-dsh.0.2.2-rc.3"><img alt="DSH Persona 0.2.7" src="https://img.shields.io/badge/release-0.2.7-0969da?style=flat-square"></a>
+  <a href="https://github.com/gulagala001/dsh-persona-plugin/releases/tag/v0.2.8-dsh.0.3.0-rc.1"><img alt="DSH Persona 0.2.8" src="https://img.shields.io/badge/release-0.2.8-0969da?style=flat-square"></a>
   <a href="https://github.com/gulagala001/dsh-persona-plugin/releases"><img alt="GitHub downloads" src="https://img.shields.io/github/downloads/gulagala001/dsh-persona-plugin/total?style=flat-square&amp;label=GitHub%20downloads&amp;color=0969da"></a>
-  <a href="#readme-install"><img alt="DSH 0.2.2-rc.3" src="https://img.shields.io/badge/DSH-0.2.2--rc.3-0969da?style=flat-square"></a>
+  <a href="#readme-install"><img alt="DSH 0.3.0-rc.1" src="https://img.shields.io/badge/DSH-0.3.0--rc.1-0969da?style=flat-square"></a>
   <a href="https://github.com/gulagala001/dsh-persona-plugin/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/gulagala001/dsh-persona-plugin?style=flat-square&amp;color=0969da"></a>
 </p>
 
@@ -23,17 +23,17 @@
 
 ## Quick start
 
-**Requires:** DSH **0.2.2-rc.3** and Node.js **24.9.0+**.
+**Requires:** DSH **0.3.0-rc.1** and Node.js **24.22.3 (24.x) / ≥26.13.1**.
 
 ### 1. Install
 
 In DSH, open **Plugins → Add plugin** and paste:
 
 ```text
-https://github.com/gulagala001/dsh-persona-plugin/releases/download/v0.2.7-dsh.0.2.2-rc.3/gulagala001-dsh-persona-plugin-0.2.7-dsh.0.2.2-rc.3.tgz
+https://github.com/gulagala001/dsh-persona-plugin/releases/download/v0.2.8-dsh.0.3.0-rc.1/gulagala001-dsh-persona-plugin-0.2.8-dsh.0.3.0-rc.1.tgz
 ```
 
-When your current task finishes, enable the plugin or restart DSH when prompted. Your settings and conversations stay as they were. Checksums: [SHA256SUMS](https://github.com/gulagala001/dsh-persona-plugin/releases/download/v0.2.7-dsh.0.2.2-rc.3/SHA256SUMS).
+When your current task finishes, enable the plugin or restart DSH when prompted. Your settings and conversations stay as they were. Checksums: [SHA256SUMS](https://github.com/gulagala001/dsh-persona-plugin/releases/download/v0.2.8-dsh.0.3.0-rc.1/SHA256SUMS).
 
 <details>
 <summary>Install or remove from the command line</summary>
@@ -41,7 +41,7 @@ When your current task finishes, enable the plugin or restart DSH when prompted.
 Use the CLI that belongs to the same DSH, replacing `desktop` with your profile:
 
 ```sh
-dsh plugin --profile desktop add "https://github.com/gulagala001/dsh-persona-plugin/releases/download/v0.2.7-dsh.0.2.2-rc.3/gulagala001-dsh-persona-plugin-0.2.7-dsh.0.2.2-rc.3.tgz"
+dsh plugin --profile desktop add "https://github.com/gulagala001/dsh-persona-plugin/releases/download/v0.2.8-dsh.0.3.0-rc.1/gulagala001-dsh-persona-plugin-0.2.8-dsh.0.3.0-rc.1.tgz"
 dsh plugin --profile desktop remove @gulagala001/dsh-persona-plugin
 ```
 
