@@ -2,6 +2,8 @@
 
 <h1 align="center">DSH Persona</h1>
 
+> **The local development build targets DSH 0.3.0 Alpha 1.**  The release links and requirements below describe the previous public build.
+
 <p align="center"><strong>Give the assistant in DSH a personality of your choice: identity, tone, how it communicates and how it formats answers.</strong><br>A DeepSeek Harness plugin</p>
 
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>

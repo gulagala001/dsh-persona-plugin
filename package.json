@@ -21,7 +21,7 @@
   },
   "engines": {
     "node": ">=24.9.0",
-    "dsh": "0.2.2-rc.3"
+    "dsh": "*"
   },
   "keywords": [
     "dsh-plugin",
@@ -55,7 +55,8 @@
     "scripts/check-release-assets.mjs"
   ],
   "peerDependencies": {
-    "@deepseek-ai/cordis": "4.1.0"
+    "@deepseek-ai/cordis": "4.1.0 || 4.2.0-alpha.4",
+    "@deepseek-ai/dsh-session-store": "*"
   },
   "devDependencies": {
     "@deepseek-ai/dsh": "0.2.2-rc.3",
@@ -79,6 +80,11 @@
         "@deepseek-ai/dsh-client-ui-permission-presets",
         "@deepseek-ai/dsh-client-store"
       ]
+    }
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-session-store": {
+      "optional": true
     }
   }
 }
