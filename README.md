@@ -2,7 +2,7 @@
 
 <h1 align="center">DSH Persona</h1>
 
-> **本地开发版支持 DSH 0.3.0 Alpha 1。** 下方发布链接和版本要求对应此前的公开版本。
+> **[DSH 0.3.0 RC1 · 0.2.8](https://github.com/gulagala001/dsh-persona-plugin/releases/latest)** · 请下载 RC1 的 .tgz 包。下方旧版安装链接供 DSH 0.2.2 使用。
 
 <p align="center"><strong>给 DSH 里的助手换个性格：身份、语气、沟通方式和回答格式都能自己定。</strong><br>DeepSeek Harness 插件</p>
 
